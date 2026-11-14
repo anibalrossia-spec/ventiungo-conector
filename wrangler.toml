@@ -1,0 +1,8 @@
+name = "ventiungo-conector"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [
+  { pattern = "ventiungo.ar/*", zone_name = "ventiungo.ar" },
+  { pattern = "www.ventiungo.ar/*", zone_name = "ventiungo.ar" }
+]

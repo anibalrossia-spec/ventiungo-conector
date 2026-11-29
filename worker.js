@@ -1,7 +1,7 @@
 // VentiunGo: ventiungo.ar toma las páginas directamente de GitHub (las actualiza Claude).
 const GH = 'https://anibalrossia-spec.github.io';
 const RAW = 'https://raw.githubusercontent.com/anibalrossia-spec/ventiungo/main';
-const APPS = { turnos: 'peluquerias', cafe: 'socio-cafe', tienda: 'flor-del-ceibo', redpro: 'redpro', cartera: 'cartera', vendedores: 'vendedores' };
+const APPS = { turnos: 'peluquerias', cafe: 'socio-cafe', tienda: 'flor-del-ceibo', heladeria: 'flor-del-ceibo', redpro: 'redpro', cartera: 'cartera', vendedores: 'vendedores' };
 const VIEJOS = { peluquerias: 'turnos', 'socio-cafe': 'cafe', 'flor-del-ceibo': 'tienda' };
 const TIPOS = { html: 'text/html; charset=utf-8', js: 'application/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
   json: 'application/json', webmanifest: 'application/manifest+json', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg',
@@ -47,6 +47,7 @@ const SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://ventiungo.ar/turnos/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ventiungo.ar/cafe/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ventiungo.ar/tienda/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ventiungo.ar/heladeria/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ventiungo.ar/redpro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ventiungo.ar/cartera/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ventiungo.ar/vendedores/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
